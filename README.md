@@ -27,8 +27,6 @@
 
 ## Запуск
 
-Требуется Python 3.10 или новее с установленным Tkinter.
-
 `python vector_editor.py`
 
 ## О проекте
